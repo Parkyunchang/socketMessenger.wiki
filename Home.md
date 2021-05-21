@@ -46,7 +46,7 @@ from PyQt5.QtWidgets import QMessageBox
 ## 화면 공유
 관련 링크 : https://github.com/qijungu/screenshare
 
-#참고자료
+# 참고자료
 
 ## SPEECH TO TEXT
 https://github.com/gowilango/SpeechRecognition/blob/master/SpeechRecognition.py
