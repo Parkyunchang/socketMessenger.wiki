@@ -23,10 +23,10 @@
 # 사용한 모듈 및 역할
 
 ## PyQt5
-*from PyQt5 import QtCore \n
-*from PyQt5.QtWidgets import *
-*from PyQt5.QtCore import QThread, pyqtSignal, pyqtSlot, Qt
-*from PyQt5.QtWidgets import QMessageBox
+from PyQt5 import QtCore 
+from PyQt5.QtWidgets import *
+from PyQt5.QtCore import QThread, pyqtSignal, pyqtSlot, Qt
+from PyQt5.QtWidgets import QMessageBox
 인터페이스를 나타내기 위해 사용한 모듈
 
 ## 소켓
