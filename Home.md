@@ -21,8 +21,9 @@
  * 파이썬
 
 # 사용한 모듈 및 역할
+
 ## PyQt5
-*from PyQt5 import QtCore
+*from PyQt5 import QtCore \n
 *from PyQt5.QtWidgets import *
 *from PyQt5.QtCore import QThread, pyqtSignal, pyqtSlot, Qt
 *from PyQt5.QtWidgets import QMessageBox
