@@ -12,36 +12,37 @@
 3.채팅 내용을 TTS 읽음 기능추가
 4.이모티콘 삭제
  
-## 커밋
-###커밋시기
+# 커밋
+
+##커밋시기
 4.28일 최초 커밋
 5.22일 최종 커밋
-## 사용언어
+# 사용언어
  * 파이썬
 
-## 사용한 모듈 및 역할
-### PyQt5
+# 사용한 모듈 및 역할
+## PyQt5
 *from PyQt5 import QtCore
 *from PyQt5.QtWidgets import *
 *from PyQt5.QtCore import QThread, pyqtSignal, pyqtSlot, Qt
 *from PyQt5.QtWidgets import QMessageBox
 인터페이스를 나타내기 위해 사용한 모듈
 
-### 소켓
+## 소켓
 *import socket
 통신간의 소켓을 이용하기 위한 모듈
 ### SPEECH TO TEXT
 * import speech_recognition as sr
 마이크로 입력한 음성은 text로 변환
 
-### 번역
+## 번역
 * from googletrans import Translator
 구글번역기를 통한 번역작업
 
-## 차후 추가를 원하는 기능
-### 실시간 음성채팅
+# 차후 추가를 원하는 기능
+## 실시간 음성채팅
 관련 링크 : https://github.com/Jadezzz/UDP_VoiceChat
-### 화면 공유
+## 화면 공유
 관련 링크 : https://github.com/qijungu/screenshare
 
 #참고자료
