@@ -57,7 +57,7 @@ https://github.com/Chance0305/Python-GoogleTranslator
 ## TTS
 https://github.com/RaiyyanAlif/Pyttsx3
 
-#개선점
+# 개선점
 
 ## 번역문제
 특정조건을 만족시키지 못하고 언어번역시 종료됨
